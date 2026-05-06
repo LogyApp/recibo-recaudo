@@ -18,8 +18,9 @@ const pool = mysql.createPool({
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASS || 'Logyser2025',
     database: process.env.DATABASE || 'Desplegables',
-    connectionLimit: 10,
-    waitForConnections: true
+    connectionLimit: 25,
+    waitForConnections: true,
+    queueLimit: 50
 });
 
 // ─── Helpers compartidos ──────────────────────────────────────────────────────
